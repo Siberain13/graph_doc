@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36">
   <diagram name="Page-1" id="QN_ANSXWfmEqG1WUBJrY">
-    <mxGraphModel dx="5939" dy="2355" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="566" dy="311" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -58,11 +58,6 @@
         <mxCell id="niXUDt0tL3LcUAWTHoQ9-14" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;fontColor=light-dark(#3131F5,#99FFFF);" value="Approve" vertex="1">
           <mxGeometry height="40" width="120" x="299.06" y="442" as="geometry" />
         </mxCell>
-        <UserObject label="&lt;img src=&quot;https://www.smartdraw.com/flowchart/img/basic-symbols-table.jpg&quot;&gt;" link="&lt;img src=&quot;https://www.smartdraw.com/flowchart/img/basic-symbols-table.jpg&quot;&gt;" id="niXUDt0tL3LcUAWTHoQ9-24">
-          <mxCell parent="1" style="text;whiteSpace=wrap;html=1;" vertex="1">
-            <mxGeometry height="40" width="30" x="-1120" y="595" as="geometry" />
-          </mxCell>
-        </UserObject>
         <mxCell id="niXUDt0tL3LcUAWTHoQ9-49" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-48" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
@@ -454,7 +449,7 @@
         <mxCell id="niXUDt0tL3LcUAWTHoQ9-183" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-181" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-169" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-181" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#3131F5,#99FFFF);" value="Formworks&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;6. Install Polyethylene sheet&lt;br&gt;0.20mm thick with 150mm Overlap length&lt;/div&gt;" vertex="1">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-181" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#3131F5,#99FFFF);" value="Formworks&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;6. Install Polyethylene sheet&lt;br&gt;0.20mm thick with 150mm Overlap length&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;7. Install Joint Seperators.&lt;/div&gt;" vertex="1">
           <mxGeometry height="73" width="254.74" x="1871" y="411" as="geometry" />
         </mxCell>
         <mxCell id="niXUDt0tL3LcUAWTHoQ9-197" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-184" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-193" value="">
@@ -509,13 +504,13 @@
         <mxCell id="niXUDt0tL3LcUAWTHoQ9-201" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;rounded=0;fontColor=light-dark(#3131F5,#99FFFF);" value="3" vertex="1">
           <mxGeometry height="30" width="30" x="2810.58" y="43.999999999999986" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-202" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=19;fontColor=light-dark(#3131F5,#99FFFF);" value="Formworks" vertex="1">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-202" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=19;fontColor=light-dark(#3131F5,#99FFFF);" value="Concrete works" vertex="1">
           <mxGeometry height="30" width="160" x="3105.58" y="98.49" as="geometry" />
         </mxCell>
         <mxCell id="niXUDt0tL3LcUAWTHoQ9-203" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-204" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-210" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-204" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#3131F5,#99FFFF);" value="Formworks&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;1. Transfer Reference level to Wooden pegs.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2. Mark Boundary line&lt;span style=&quot;background-color: transparent;&quot;&gt;.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;3. Install Steel post, offset from boundary line.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;4. Install Side formworks, align with Pegs&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;5. Seal gap with Masking tape&lt;/div&gt;" vertex="1">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-204" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#3131F5,#99FFFF);" value="Concrete works&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;1. Setup Concrete pump and Deliver pipe.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2. Setup Rotate laser transmitter&lt;span style=&quot;background-color: transparent;&quot;&gt;.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;3. Transfer Reference level to Hard surface.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;4. Calibrate Laser Screeding machine compare to Hard surface.&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="120" width="254.74" x="2697.58" y="121.99999999999997" as="geometry" />
         </mxCell>
         <mxCell id="niXUDt0tL3LcUAWTHoQ9-205" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-208" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-211" value="">
@@ -523,129 +518,132 @@
         </mxCell>
         <mxCell id="niXUDt0tL3LcUAWTHoQ9-206" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-205" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" value="No" vertex="1">
           <mxGeometry relative="1" x="0.1977" as="geometry">
-            <mxPoint x="-5" as="offset" />
+            <mxPoint x="-11" y="-1" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="niXUDt0tL3LcUAWTHoQ9-207" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-208" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-227" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-208" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;fontColor=light-dark(#3131F5,#99FFFF);" value="Formworks Level Correct?" vertex="1">
-          <mxGeometry height="40" width="120" x="2765.58" y="337" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-241" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-207" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=light-dark(#3131F5,#99FFFF);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.0197" as="geometry">
+            <mxPoint x="-1" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-208" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;fontColor=light-dark(#3131F5,#99FFFF);" value="Calibration result acceptable?" vertex="1">
+          <mxGeometry height="40" width="120" x="2765.58" y="290" as="geometry" />
         </mxCell>
         <mxCell id="niXUDt0tL3LcUAWTHoQ9-209" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-210" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-208" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="niXUDt0tL3LcUAWTHoQ9-210" parent="1" style="shape=waypoint;sketch=0;size=6;pointerEvents=1;points=[];fillColor=default;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;rounded=0;fontColor=light-dark(#3131F5,#99FFFF);" value="" vertex="1">
-          <mxGeometry height="20" width="20" x="2815.58" y="266.01" as="geometry" />
+          <mxGeometry height="20" width="20" x="2815.58" y="257.01" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-211" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontColor=light-dark(#3131F5,#99FFFF);" value="1. Recheck Wooden peg level&lt;div&gt;2.&amp;nbsp;&lt;span style=&quot;background-color: transparent;&quot;&gt;Adjust Formworks to Wooden pegs.&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="214.94" x="2944.58" y="327" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-211" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontColor=light-dark(#3131F5,#99FFFF);" value="1. Re-calibrate Screeding machine" vertex="1">
+          <mxGeometry height="30" width="214.94" x="2951.58" y="295" as="geometry" />
         </mxCell>
         <mxCell id="niXUDt0tL3LcUAWTHoQ9-212" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-211" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.033;entryY=0.817;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-210">
-          <mxGeometry relative="1" as="geometry">
+          <mxGeometry relative="1" x="0.0267" as="geometry">
             <Array as="points">
-              <mxPoint x="3052" y="276" />
+              <mxPoint x="3059" y="267" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-213" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-214" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-221" value="">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-254" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-227" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-253" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-214" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#3131F5,#99FFFF);" value="Rebars works&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;1. Cut Main rebar (DB12) to size.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2. Make Rebar spacer and Rebar chair&lt;span style=&quot;background-color: transparent;&quot;&gt;.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;3. Assembly Rebar to mesh #200 at yard, &lt;br&gt;tie with Steel wire.&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;4. Cut Special rebar, joint dowel to size.&lt;/div&gt;" vertex="1">
-          <mxGeometry height="104" width="254.74" x="2697.58" y="584.49" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-227" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#3131F5,#99FFFF);verticalAlign=bottom;" value="Concrete works&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;5. Que concrete XXXksc, slump +/- cm&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;6. Pour Concrete using Concrete pump.&lt;br&gt;Use Concrete rake to spread concrete.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;Vibrate concrete in each area with Vibrator for at least 8 second.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;7. Use Power rake to adjust fresh concrete level to within +/- 10mm from Reference level.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;8. Use Laser screeding machine to correct fresh concrete level to Reference level.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;9. On hard to reach area, using Concrete rake and hand trowel to leveling fresh concrete.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;10. Periodically heck concrete level.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="216.51" width="254.74" x="2697.58" y="282.49" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-215" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-219" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-222" value="">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-242" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-246" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-248" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-216" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-215" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" value="No" vertex="1">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-243" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-242" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" value="No" vertex="1">
           <mxGeometry relative="1" x="0.1977" as="geometry">
-            <mxPoint x="-5" as="offset" />
+            <mxPoint x="-11" y="-1" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-217" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-219" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-229" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-218" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-217" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=light-dark(#3131F5,#99FFFF);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
-          <mxGeometry relative="1" x="-0.1077" as="geometry">
-            <mxPoint as="offset" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-244" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-246" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="niXUDt0tL3LcUAWTHoQ9-257" value="">
+          <mxGeometry relative="1" x="-0.2741" as="geometry">
+            <mxPoint x="2825" y="770" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-219" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;fontColor=light-dark(#3131F5,#99FFFF);" value="Sizing, Length and Number Correct?" vertex="1">
-          <mxGeometry height="40" width="120" x="2765.58" y="754.49" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-245" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-244" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=light-dark(#3131F5,#99FFFF);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.2741" as="geometry">
+            <mxPoint x="-1" y="-1" as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-220" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-221" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-219" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-246" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;fontColor=light-dark(#3131F5,#99FFFF);" value="Is Concrete level Correct?" vertex="1">
+          <mxGeometry height="40" width="120" x="2765.58" y="555" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-221" parent="1" style="shape=waypoint;sketch=0;size=6;pointerEvents=1;points=[];fillColor=default;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;rounded=0;fontColor=light-dark(#3131F5,#99FFFF);" value="" vertex="1">
-          <mxGeometry height="20" width="20" x="2815.58" y="708.99" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-248" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontColor=light-dark(#3131F5,#99FFFF);" value="1. Use Power rake to readjust concrete level.&lt;div&gt;2. Use Laser screeding machine to leveling concrete.&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(49, 49, 245), rgb(153, 255, 255));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="248.42" x="2952.3199999999997" y="545" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-222" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontColor=light-dark(#3131F5,#99FFFF);" value="1. Salvage the wrongly cut rebar.&lt;div&gt;2. Re-cut rebar - matching size, count and length&lt;span style=&quot;background-color: transparent;&quot;&gt;.&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="214.94" x="2944.58" y="744.49" as="geometry" />
-        </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-223" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-222" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.033;entryY=0.817;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-221">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-249" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-248" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.669;entryY=0.471;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-253">
+          <mxGeometry relative="1" x="0.0646" as="geometry">
             <Array as="points">
-              <mxPoint x="3052.08" y="718.99" />
+              <mxPoint x="3080" y="526" />
             </Array>
+            <mxPoint x="2826" y="536" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-224" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=19;fontColor=light-dark(#3131F5,#99FFFF);" value="Rebars works" vertex="1">
-          <mxGeometry height="30" width="176" x="3113.58" y="538" as="geometry" />
-        </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-225" parent="1" style="line;strokeWidth=2;html=1;fontColor=light-dark(#3131F5,#99FFFF);" value="" vertex="1">
-          <mxGeometry height="10" width="810" x="2489.58" y="528" as="geometry" />
-        </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-226" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-227" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-214" value="">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-256" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-253" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-246" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-227" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#3131F5,#99FFFF);" value="Formworks&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;6. Install Polyethylene sheet&lt;br&gt;0.20mm thick with 150mm Overlap length&lt;/div&gt;" vertex="1">
-          <mxGeometry height="73" width="254.74" x="2697.58" y="418.49" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-253" parent="1" style="shape=waypoint;sketch=0;size=6;pointerEvents=1;points=[];fillColor=default;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;rounded=0;fontColor=light-dark(#3131F5,#99FFFF);" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="2815.58" y="516" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-228" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-229" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-236" value="">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-269" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-257" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-267" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-229" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#3131F5,#99FFFF);" value="Rebars works&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;5. Install Bottom Layer Rebars.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;6. Install Dowel bars and Special rebars&lt;span style=&quot;background-color: transparent;&quot;&gt;.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;7. Install Top Layer Rebars.&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="80.51" width="254.74" x="2697.58" y="845.49" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-257" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#3131F5,#99FFFF);verticalAlign=bottom;" value="Concrete works&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;11.&amp;nbsp; Wait for Concrete to settle and for Bleeding water to dry&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="73" width="254.74" x="2698.21" y="639" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-230" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-234" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-237" value="">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-259" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-263" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-264" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-231" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-230" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" value="No" vertex="1">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-260" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-259" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" value="No" vertex="1">
           <mxGeometry relative="1" x="0.1977" as="geometry">
-            <mxPoint x="-5" as="offset" />
+            <mxPoint x="-11" y="-1" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-232" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-234" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="niXUDt0tL3LcUAWTHoQ9-239" value="">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="2824.9799999999996" y="1036.99" as="targetPoint" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-261" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-263" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="niXUDt0tL3LcUAWTHoQ9-268" value="">
+          <mxGeometry relative="1" x="-0.2741" as="geometry">
+            <mxPoint x="2824.37" y="883" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-233" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-232" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=light-dark(#3131F5,#99FFFF);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
-          <mxGeometry relative="1" x="-0.3826" as="geometry">
-            <mxPoint y="11" as="offset" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-262" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-261" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=light-dark(#3131F5,#99FFFF);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.2741" as="geometry">
+            <mxPoint x="-1" y="-1" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-234" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;fontColor=light-dark(#3131F5,#99FFFF);" value="Rebar installation and Covering Correct?" vertex="1">
-          <mxGeometry height="40" width="120" x="2765.58" y="999.99" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-263" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;fontColor=light-dark(#3131F5,#99FFFF);" value="Is Bleeding water Dry?" vertex="1">
+          <mxGeometry height="40" width="120" x="2764.95" y="789" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-235" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-236" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-234" value="">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-264" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontColor=light-dark(#3131F5,#99FFFF);" value="1. Wait until Bleeding water dry.&lt;div&gt;Do not Trowel finish surface while Bleeding water still there.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="248.42" x="2951.6899999999996" y="779" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-265" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-264" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.669;entryY=0.471;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-267">
+          <mxGeometry relative="1" x="0.0646" as="geometry">
+            <Array as="points">
+              <mxPoint x="3079.37" y="751" />
+            </Array>
+            <mxPoint x="2825.37" y="761" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-266" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-267" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-263" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-236" parent="1" style="shape=waypoint;sketch=0;size=6;pointerEvents=1;points=[];fillColor=default;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;rounded=0;fontColor=light-dark(#3131F5,#99FFFF);" value="" vertex="1">
-          <mxGeometry height="20" width="20" x="2815.58" y="954.49" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-267" parent="1" style="shape=waypoint;sketch=0;size=6;pointerEvents=1;points=[];fillColor=default;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;rounded=0;fontColor=light-dark(#3131F5,#99FFFF);" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="2814.95" y="741" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-237" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontColor=light-dark(#3131F5,#99FFFF);" value="1. Rectify erroneous installed rebars.&amp;nbsp;&lt;div&gt;2. Re-adjust Rebar spacers so covering meet design condition&lt;span style=&quot;background-color: transparent;&quot;&gt;.&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="214.94" x="2944.58" y="989.99" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-271" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-268" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-270" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-238" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-237" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.033;entryY=0.817;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#3131F5,#99FFFF);" target="niXUDt0tL3LcUAWTHoQ9-236">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="3052.08" y="964.49" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-268" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#3131F5,#99FFFF);verticalAlign=top;" value="Concrete works&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;12.&amp;nbsp; Use Pan walk-behind trowel machine to trowel floor surface.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;13.&amp;nbsp; Use Blade walk-behind trowel machine to trowel floor surface.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;14.&amp;nbsp; Use Ride-on trowel machine to burnished floor surface.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;15.&amp;nbsp; Apply Floor hardener and Curing compound.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="93" width="362.42" x="2643.74" y="881" as="geometry" />
         </mxCell>
-        <mxCell id="niXUDt0tL3LcUAWTHoQ9-239" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;rounded=0;fontColor=light-dark(#3131F5,#99FFFF);" value="2" vertex="1">
-          <mxGeometry height="30" width="30" x="2810.58" y="1116.49" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-270" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontColor=light-dark(#3131F5,#99FFFF);" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;Finish&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="65.06" x="2792.42" y="1029.5" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
