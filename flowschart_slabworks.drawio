@@ -1,360 +1,451 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36">
   <diagram name="Page-1" id="QN_ANSXWfmEqG1WUBJrY">
-    <mxGraphModel dx="2049" dy="1126" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="3591" dy="1064" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-102" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;labelPosition=center;verticalLabelPosition=top;verticalAlign=bottom;" value="" vertex="1">
-          <mxGeometry height="1030" width="610" x="40" y="40" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-47" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-40">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-12" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-11">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;START&lt;/font&gt;" vertex="1">
-          <mxGeometry height="20" width="70" x="226" y="60" as="geometry" />
+        <mxCell id="UfvrPaSpWFgdfEzFHFTV-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;Start&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="65.06" x="326.53" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-39" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="UfvrPaSpWFgdfEzFHFTV-38" value="">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-13" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-9">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-71" connectable="0" parent="UfvrPaSpWFgdfEzFHFTV-39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Yes" vertex="1">
-          <mxGeometry relative="1" x="-0.5278" as="geometry">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-19" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.0856" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-51" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-49">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="376" y="203" />
-              <mxPoint x="376" y="330" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-70" connectable="0" parent="UfvrPaSpWFgdfEzFHFTV-51" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="No" vertex="1">
-          <mxGeometry relative="1" x="-0.7301" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-36" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;" value="Req. Scaffold?" vertex="1">
-          <mxGeometry height="40" width="120" x="201" y="183" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-50" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-49">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="130" y="330" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Erect Scaffold" vertex="1">
-          <mxGeometry height="40" width="120" x="69.75" y="243" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-48" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-36">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-68" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-66" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-40" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Study Drawing" vertex="1">
-          <mxGeometry height="40" width="142.5" x="189.75" y="110" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-58" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-54">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-49" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Measure Opening size" vertex="1">
-          <mxGeometry height="40" width="146.25" x="187.88" y="310" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-61" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="JOCXqTmuE0BlLC8LBquh-2">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-30" y="580" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-73" connectable="0" parent="UfvrPaSpWFgdfEzFHFTV-61" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Yes" vertex="1">
-          <mxGeometry relative="1" x="-0.0226" y="1" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-63" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="UfvrPaSpWFgdfEzFHFTV-62" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-72" connectable="0" parent="UfvrPaSpWFgdfEzFHFTV-63" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="No" vertex="1">
-          <mxGeometry relative="1" x="-0.2675" y="1" as="geometry">
-            <mxPoint x="6" y="1" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-54" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;" value="Sizing correct?" vertex="1">
-          <mxGeometry height="40" width="120" x="201" y="469" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-83" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-82">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-57" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Inspect material" vertex="1">
-          <mxGeometry height="40" width="146.25" x="187.88" y="635" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-65" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-62" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-64">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-74" connectable="0" parent="UfvrPaSpWFgdfEzFHFTV-65" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Yes" vertex="1">
-          <mxGeometry relative="1" x="-0.0062" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-68" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-62" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-67">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-75" connectable="0" parent="UfvrPaSpWFgdfEzFHFTV-68" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="No" vertex="1">
-          <mxGeometry relative="1" x="0.4426" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-62" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;" value="Revise sizing?" vertex="1">
-          <mxGeometry height="40" width="120" x="378" y="469" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-66" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-64" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-54">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-64" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Cut Frame to size" vertex="1">
-          <mxGeometry height="40" width="120" x="378" y="394" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-69" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-54">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-67" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Modify opening" vertex="1">
-          <mxGeometry height="40" width="120" x="507" y="361" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-85" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-82" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-84">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-95" connectable="0" parent="UfvrPaSpWFgdfEzFHFTV-85" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="No" vertex="1">
-          <mxGeometry relative="1" x="0.0121" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-88" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-82" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-87">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-96" connectable="0" parent="UfvrPaSpWFgdfEzFHFTV-88" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Yes" vertex="1">
-          <mxGeometry relative="1" x="0.03" y="-1" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-82" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;" value="Material follow specs?" vertex="1">
-          <mxGeometry height="40" width="120" x="201" y="702" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-86" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-84" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-57">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="447" y="655" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-84" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Reject material" vertex="1">
-          <mxGeometry height="40" width="120" x="387" y="702" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-92" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-87" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-89">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-87" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Inspect &lt;br&gt;Storage location" vertex="1">
-          <mxGeometry height="40" width="146.25" x="187.88" y="793" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-93" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-89" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-90">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-97" connectable="0" parent="UfvrPaSpWFgdfEzFHFTV-93" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="No" vertex="1">
-          <mxGeometry relative="1" x="-0.0216" y="1" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-98" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-89" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-94">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-99" connectable="0" parent="UfvrPaSpWFgdfEzFHFTV-98" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Yes" vertex="1">
-          <mxGeometry relative="1" x="-0.0048" y="-1" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-89" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;" value="Storage accessible?&lt;div&gt;Has enough capacity?&lt;/div&gt;" vertex="1">
-          <mxGeometry height="40" width="135.01" x="196" y="863" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-91" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-90" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-87">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="447" y="813" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-90" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Change storage location" vertex="1">
-          <mxGeometry height="40" width="120" x="387" y="863" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-101" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-94" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="263.5" y="1022" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-94" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Store material at storage location" vertex="1">
-          <mxGeometry height="40" width="120" x="203.5" y="943" as="geometry" />
+        <mxCell id="UfvrPaSpWFgdfEzFHFTV-36" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;" value="Approve" vertex="1">
+          <mxGeometry height="40" width="120" x="299.06" y="251.5" as="geometry" />
         </mxCell>
         <mxCell id="UfvrPaSpWFgdfEzFHFTV-104" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=19;" value="Site Preparation" vertex="1">
-          <mxGeometry height="30" width="160" x="468" y="60" as="geometry" />
+          <mxGeometry height="30" width="160" x="650" y="735" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-106" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;Finish&lt;/font&gt;" vertex="1">
-          <mxGeometry height="20" width="70" x="228.51" y="1022" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-107" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;labelPosition=center;verticalLabelPosition=top;verticalAlign=bottom;" value="" vertex="1">
-          <mxGeometry height="1030" width="610" x="698" y="40" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-108" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-109" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-118">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-15" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-14">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-109" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;START&lt;/font&gt;" vertex="1">
-          <mxGeometry height="20" width="70" x="866" y="60" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-9" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Submit Material for Approval" vertex="1">
+          <mxGeometry height="60" width="142.5" x="287.81" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-160" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-118" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="UfvrPaSpWFgdfEzFHFTV-159" value="">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-75" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-72" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-118" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Study Drawing" vertex="1">
-          <mxGeometry height="40" width="142.5" x="829.75" y="110" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-11" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Submit Shop drawing for Approval" vertex="1">
+          <mxGeometry height="60" width="142.5" x="287.81" y="130" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-155" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=19;" value="Windows Installation" vertex="1">
-          <mxGeometry height="30" width="198" x="1088" y="60" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-157" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;Finish&lt;/font&gt;" vertex="1">
-          <mxGeometry height="20" width="70" x="1081.25" y="750" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-162" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-159" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="UfvrPaSpWFgdfEzFHFTV-161" value="">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-38" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-37">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-182" connectable="0" parent="UfvrPaSpWFgdfEzFHFTV-162" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Yes" vertex="1">
-          <mxGeometry relative="1" x="-0.0671" as="geometry">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-46" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.15" y="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-168" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-159" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="JOCXqTmuE0BlLC8LBquh-4">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-43" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-42" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-183" connectable="0" parent="UfvrPaSpWFgdfEzFHFTV-168" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="No" vertex="1">
-          <mxGeometry relative="1" x="-0.0317" as="geometry">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-45" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-43" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
+          <mxGeometry relative="1" x="-0.0023" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-159" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Is Addition top support require?" vertex="1">
-          <mxGeometry height="40" width="178" x="812" y="190" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-14" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;" value="Approve" vertex="1">
+          <mxGeometry height="40" width="120" x="299.06" y="455" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-167" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-161" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-159">
+        <UserObject label="&lt;img src=&quot;https://www.smartdraw.com/flowchart/img/basic-symbols-table.jpg&quot;&gt;" link="&lt;img src=&quot;https://www.smartdraw.com/flowchart/img/basic-symbols-table.jpg&quot;&gt;" id="niXUDt0tL3LcUAWTHoQ9-24">
+          <mxCell parent="1" style="text;whiteSpace=wrap;html=1;" vertex="1">
+            <mxGeometry height="40" width="30" x="-1120" y="595" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-49" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-48" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-51" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.2387" y="-3" as="geometry">
+            <mxPoint x="2" y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-57" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-56" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-59" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-57" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
+          <mxGeometry relative="1" x="-0.1686" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-27" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;" value="Contradiction?" vertex="1">
+          <mxGeometry height="40" width="120" x="299.06" y="636" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-80" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-79" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Site Preparation&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;1. Site clearing&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2. Setting off, make Reference line and Level&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;3. Mark Existing underground infrastructure with Flag and Pole&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="89" width="251.48" x="232.78" y="746" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-39" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Check for Existing Underground Infrastructure with As-built and Probe hole&amp;nbsp;" vertex="1">
+          <mxGeometry height="64.5" width="170" x="274.06" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-44" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" x="0.0572" as="geometry">
+            <Array as="points">
+              <mxPoint x="541.3" y="420" />
+            </Array>
+            <mxPoint x="360" y="419.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Revise Material list&lt;br&gt;and Resubmit" vertex="1">
+          <mxGeometry height="60" width="120" x="481.24999999999994" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-55" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-56">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1089" y="170" />
-              <mxPoint x="901" y="170" />
+              <mxPoint x="538.5" y="710" />
+            </Array>
+            <mxPoint x="500" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="478.5199999999999" y="626" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-58" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-35" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-56" parent="1" style="shape=waypoint;sketch=0;fillStyle=solid;size=6;pointerEvents=1;points=[];fillColor=none;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="349.06" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-73" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-72" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="525.1" y="221" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-161" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Field weld &lt;br&gt;Steel angle support" vertex="1">
-          <mxGeometry height="40" width="110" x="1039" y="190" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-66" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Revise Shop drawing and Resubmit" vertex="1">
+          <mxGeometry height="50" width="130.13" x="460" y="246.5" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-169" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-163" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-164">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-71" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-66" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-163" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Drill hole and install Chemical anchor" vertex="1">
-          <mxGeometry height="40" width="153" x="824.5" y="350" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-67" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Comment or Changes According to site" vertex="1">
+          <mxGeometry height="60" width="152.5" x="630" y="241.5" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-170" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-164" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-165">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="901.969696969697" y="470" as="targetPoint" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-76" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-72" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-36" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-72" parent="1" style="shape=waypoint;sketch=0;size=6;pointerEvents=1;points=[];fillColor=default;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;rounded=0;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="349.05500000000006" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-84" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-79" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-83" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-79" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Subgrade Compaction&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;1. Transfer Reference level to Wooden pegs.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2. Compact with 5-ton Roller compactor.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;3. Grade Subgrade to Reference level.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="89" width="251.48" x="233.32" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-88" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-85" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-83" parent="1" style="shape=waypoint;sketch=0;size=6;pointerEvents=1;points=[];fillColor=default;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;rounded=0;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="349.06" y="991.5" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-91" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-85" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-89" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-95" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-91" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
+          <mxGeometry relative="1" x="-0.3219" y="1" as="geometry">
+            <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-164" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Assembly Mullion with Steel support" vertex="1">
-          <mxGeometry height="40" width="154.5" x="824.5" y="414" as="geometry" />
-        </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-171" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-165" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-166">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-93" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-85" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-92" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-165" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Install Mullion to bottom support on Chemical Anchor" vertex="1">
-          <mxGeometry height="40" width="154.5" x="824.5" y="479" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-94" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-93" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.1605" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-179" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-166" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="UfvrPaSpWFgdfEzFHFTV-172">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-85" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;" value="Subgrade Level Correct?" vertex="1">
+          <mxGeometry height="40" width="120" x="299.06" y="1034" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-90" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-89" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-83">
+          <mxGeometry relative="1" x="0.1989" as="geometry">
+            <Array as="points">
+              <mxPoint x="572.6" y="1001.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-89" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="1. Recheck Wooden peg level&lt;div&gt;2.&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Grade Subgrade to Reference level.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="214.94" x="465.06" y="1024" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-92" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="26" width="30" x="344.06" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-102" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-96" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-101" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-166" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Assembe Transom &lt;br&gt;with Gasket" vertex="1">
-          <mxGeometry height="41" width="154.5" x="824.5" y="543" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-96" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="30" x="1185" y="68.51" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-200" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-172" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-174">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-97" parent="1" style="line;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="810" x="10" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-98" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=19;" value="Subgrade Compaction" vertex="1">
+          <mxGeometry height="30" width="214.94" x="595.06" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-99" parent="1" style="line;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="810" x="10" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-100" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=19;" value="Subbase works" vertex="1">
+          <mxGeometry height="30" width="160" x="1480" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-106" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-101" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-105" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-172" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Install Transom on Mullion, secure it with Spring bolt" vertex="1">
-          <mxGeometry height="41" width="154.5" x="824.5" y="607" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-101" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Subbase works&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;1. Transfer Reference level to Wooden pegs.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2. Backfill and&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;Grade&amp;nbsp; to +150mm lift.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;3. Compact with 5-ton Roller compactor.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;4. Backfill and&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;Grade&amp;nbsp; to +150mm lift.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;5. Compact with 5-ton Roller compactor.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;6. Grade to Reference level, at Wooden pegs&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="254.74" x="1072" y="138.51" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-186" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-174" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-175">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-109" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-104" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-108" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-174" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Adjust Mullion and Transom and alignment" vertex="1">
-          <mxGeometry height="40" width="153" x="824.5" y="678" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-123" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-109" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
+          <mxGeometry relative="1" x="0.1977" as="geometry">
+            <mxPoint x="-5" as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-187" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-175" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-176">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-119" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-104" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-112" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-175" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Cast None-shrink grout" vertex="1">
-          <mxGeometry height="40" width="154.5" x="824.5" y="742" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-122" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-119" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.5118" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-188" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-176" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-177">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-162" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-119" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.5118" y="2" as="geometry">
+            <mxPoint x="401" y="-31" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-104" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;" value="Subbase Level Correct?" vertex="1">
+          <mxGeometry height="40" width="120" x="1139.9999999999998" y="319.51" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-107" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-105" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-104" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-176" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Install Backing rod and seal with Silicone" vertex="1">
-          <mxGeometry height="40" width="154.5" x="824.5" y="807" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-105" parent="1" style="shape=waypoint;sketch=0;size=6;pointerEvents=1;points=[];fillColor=default;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;rounded=0;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="1190" y="274.01" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-189" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-177" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-178">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-108" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="1. Recheck Wooden peg level&lt;div&gt;2.&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Grade Subbase to Reference level.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="214.94" x="1319" y="309.51" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-110" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-108" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.033;entryY=0.817;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-105">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1426.5" y="284.01" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-111" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-112" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-116" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-177" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Install Metal Trim" vertex="1">
-          <mxGeometry height="41" width="154.5" x="824.5" y="871" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-112" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Sand layer works&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;1. Transfer Reference level to Wooden pegs.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2. Backfill and&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;Grade&amp;nbsp; to +50mm lift.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;3. Spray water to achieve water content.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;4. Compact with Walk-behind roller compactor.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;5.&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Grade to Reference level, at Wooden pegs&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="104" width="254.74" x="1072" y="445.51" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-205" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-178" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-191">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-113" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-114" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-117" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-178" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Install Membrane sheet &lt;br&gt;with screw" vertex="1">
-          <mxGeometry height="41" width="154.5" x="824.5" y="935" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-146" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-113" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
+          <mxGeometry relative="1" x="-0.0026" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-190" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-191" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-193">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-145" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-114" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="niXUDt0tL3LcUAWTHoQ9-136" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-191" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Insert Glass support into Mullion&#39;s slot" vertex="1">
-          <mxGeometry height="40" width="153" x="1039" y="350" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-147" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-145" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.379" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-192" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-193" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-195">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-114" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;" value="Sand Layer &lt;br&gt;Level Correct?" vertex="1">
+          <mxGeometry height="40" width="120" x="1139.9999999999998" y="612.51" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-115" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-116" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-114" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-193" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Insert Standing bolt into Mullion&#39;s slot" vertex="1">
-          <mxGeometry height="40" width="154.5" x="1039" y="414" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-116" parent="1" style="shape=waypoint;sketch=0;size=6;pointerEvents=1;points=[];fillColor=default;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;rounded=0;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="1190" y="567.01" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-194" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-195" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-197">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-117" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="1. Recheck Wooden peg level&lt;div&gt;2.&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Grade Sand to Reference level.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="214.94" x="1319" y="602.51" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-118" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-117" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.033;entryY=0.817;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-116">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1426.5" y="577.01" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-120" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=19;" value="Sand layer Works" vertex="1">
+          <mxGeometry height="30" width="176" x="1460" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-121" parent="1" style="line;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="810" x="836" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-135" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-136" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-140" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-195" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Place Glass Panel on support" vertex="1">
-          <mxGeometry height="40" width="154.5" x="1039" y="479" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-136" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Lean Concrete works&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;1. Transfer Reference level to Wooden pegs.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2. Install Formworks, top of formworks align with Wooden pegs.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;3. Install Leveling pin.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="73" width="254.74" x="1072.37" y="741.51" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-196" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-197" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-198">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-137" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-138" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-141" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-197" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Install Cover C section" vertex="1">
-          <mxGeometry height="41" width="154.5" x="1039" y="543" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-151" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-137" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
+          <mxGeometry relative="1" x="-0.0438" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-203" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-198" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-201">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-149" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-138" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-148" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-198" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Install Pressure plate and fasten it to Standing bolt" vertex="1">
-          <mxGeometry height="41" width="154.5" x="1039" y="607" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-152" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-149" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.1628" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-204" edge="1" parent="1" source="UfvrPaSpWFgdfEzFHFTV-201" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-157">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-138" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;" value="Lean&amp;nbsp;Level and Thickness Correct?" vertex="1">
+          <mxGeometry height="40" width="120" x="1140.3699999999997" y="881.51" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-139" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-140" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-138" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UfvrPaSpWFgdfEzFHFTV-201" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Install Covercap" vertex="1">
-          <mxGeometry height="41" width="154.5" x="1039" y="677.5" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-140" parent="1" style="shape=waypoint;sketch=0;size=6;pointerEvents=1;points=[];fillColor=default;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;rounded=0;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="1190.37" y="836.01" as="geometry" />
         </mxCell>
-        <mxCell id="JOCXqTmuE0BlLC8LBquh-3" edge="1" parent="1" source="JOCXqTmuE0BlLC8LBquh-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-57">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-141" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="1. Recheck Wooden peg level&lt;div&gt;2.&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Adjust Formworks to Wooden level.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;3. Adjust Leveling pin.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="214.94" x="1319.37" y="871.51" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-142" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-141" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.033;entryY=0.817;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-140">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1426.87" y="846.01" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-143" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=19;" value="Lean Concrete Works" vertex="1">
+          <mxGeometry height="30" width="206.37" x="1430" y="712" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-144" parent="1" style="line;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="810" x="836.37" y="702" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-154" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-148" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1200" y="1092.51" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-148" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Lean Concrete works&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;5. Pour Lean concrete.&amp;nbsp;Rake Lean concrete to control level at Top of formworks and Leveling pin&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;6.&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Wait for 7 hours then remove Formworks.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="73" width="276" x="1062" y="964.51" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-153" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;rounded=0;" value="2" vertex="1">
+          <mxGeometry height="30" width="30" x="1184" y="1094" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-155" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-156" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-159" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="JOCXqTmuE0BlLC8LBquh-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Material On site" vertex="1">
-          <mxGeometry height="40" width="120" x="201.01" y="550" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-156" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;rounded=0;" value="2" vertex="1">
+          <mxGeometry height="30" width="30" x="1984" y="68.50999999999999" as="geometry" />
         </mxCell>
-        <mxCell id="JOCXqTmuE0BlLC8LBquh-5" edge="1" parent="1" source="JOCXqTmuE0BlLC8LBquh-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UfvrPaSpWFgdfEzFHFTV-163">
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-157" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=19;" value="Formworks" vertex="1">
+          <mxGeometry height="30" width="160" x="2279" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-158" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-159" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-165" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="JOCXqTmuE0BlLC8LBquh-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Move Material &lt;br&gt;to Installation site" vertex="1">
-          <mxGeometry height="40" width="153" x="824.5" y="283" as="geometry" />
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-159" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Formworks&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;1. Transfer Reference level to Wooden pegs.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2. Mark Boundary line&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;3. Install Steel post, offset from boundary line.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;4. Install Side formworks, align with Pegs&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;5. Seal gap with Masking tape&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="254.74" x="1871" y="138.51" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-160" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-163" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-166" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-161" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-160" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
+          <mxGeometry relative="1" x="0.1977" as="geometry">
+            <mxPoint x="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-182" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-163" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-181" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-163" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;" value="Formworks Level Correct?" vertex="1">
+          <mxGeometry height="40" width="120" x="1938.9999999999998" y="319.51" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-164" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-165" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-163" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-165" parent="1" style="shape=waypoint;sketch=0;size=6;pointerEvents=1;points=[];fillColor=default;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;rounded=0;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="1989" y="274.01" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-166" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="1. Recheck Wooden peg level&lt;div&gt;2.&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Adjust Formworks to Wooden pegs.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="214.94" x="2118" y="309.51" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-167" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-166" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.033;entryY=0.817;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-165">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2225.5" y="284.01" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-168" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-169" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-174" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-169" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Rebars works&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;1. Transfer Reference level to Wooden pegs.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2. Mark Boundary line&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;3. Install Steel post, offset from boundary line.&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;4. Install Side formworks, align with Pegs&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;5. Seal gap with Masking tape&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="254.74" x="1871" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-170" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-172" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-175" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-171" connectable="0" parent="niXUDt0tL3LcUAWTHoQ9-170" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
+          <mxGeometry relative="1" x="0.1977" as="geometry">
+            <mxPoint x="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-172" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;" value="Formworks Level Correct?" vertex="1">
+          <mxGeometry height="40" width="120" x="1939" y="711" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-173" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-174" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-172" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-174" parent="1" style="shape=waypoint;sketch=0;size=6;pointerEvents=1;points=[];fillColor=default;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;rounded=0;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="1989" y="665.5" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-175" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="1. Recheck Wooden peg level&lt;div&gt;2.&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Adjust Formworks to Wooden pegs.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="214.94" x="2118" y="701" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-176" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-175" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.033;entryY=0.817;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-174">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2225.5" y="675.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-179" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=19;" value="Rebars works" vertex="1">
+          <mxGeometry height="30" width="176" x="2287" y="507.51" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-180" parent="1" style="line;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="810" x="1663" y="497.51" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-183" edge="1" parent="1" source="niXUDt0tL3LcUAWTHoQ9-181" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="niXUDt0tL3LcUAWTHoQ9-169" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="niXUDt0tL3LcUAWTHoQ9-181" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Formworks&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;6. Install Polyethylene sheet&lt;br&gt;0.20mm thick with 150mm Overlap length&lt;/div&gt;" vertex="1">
+          <mxGeometry height="73" width="254.74" x="1871" y="401" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
